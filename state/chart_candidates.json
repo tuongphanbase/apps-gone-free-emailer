@@ -1086,7 +1086,7 @@
 },
 "596026805": {
 "name": "PhotoPills",
-"price": 5.49,
+"price": 10.99,
 "first_seen": "2026-11-26",
 "last_checked": "2026-11-30",
 "misses": 0
@@ -1450,7 +1450,7 @@
 },
 "639343132": {
 "name": "iConnectHue for Philips Hue",
-"price": 2.99,
+"price": 3.99,
 "first_seen": "2026-11-29",
 "last_checked": "2026-11-30",
 "misses": 0
@@ -1500,6 +1500,55 @@
 "357404131": {
 "name": "Slow Shutter Cam",
 "price": 2.99,
+"first_seen": "2026-11-30",
+"last_checked": "2026-11-30",
+"misses": 0
+},
+"972387337": {
+"name": "Scrivener",
+"price": 23.99,
+"first_seen": "2026-11-30",
+"last_checked": "2026-11-30",
+"misses": 0
+},
+"340779800": {
+"name": "The Christmas List",
+"price": 2.99,
+"first_seen": "2026-11-30",
+"last_checked": "2026-11-30",
+"misses": 0
+},
+"6838253292": {
+"name": "Drink the Ocean!",
+"price": 2.99,
+"first_seen": "2026-11-30",
+"last_checked": "2026-11-30",
+"misses": 0
+},
+"317518472": {
+"name": "Primos Hunting Calls",
+"price": 1.99,
+"first_seen": "2026-11-30",
+"last_checked": "2026-11-30",
+"misses": 0
+},
+"443321291": {
+"name": "CCW – Concealed Carry 50 State",
+"price": 1.99,
+"first_seen": "2026-11-30",
+"last_checked": "2026-11-30",
+"misses": 0
+},
+"493157418": {
+"name": "Theory Lessons",
+"price": 2.99,
+"first_seen": "2026-11-30",
+"last_checked": "2026-11-30",
+"misses": 0
+},
+"6785658490": {
+"name": "EpicenterDSP Player",
+"price": 9.99,
 "first_seen": "2026-11-30",
 "last_checked": "2026-11-30",
 "misses": 0
