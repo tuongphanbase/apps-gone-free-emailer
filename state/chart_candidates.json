@@ -120,7 +120,7 @@
 },
 "6818514178": {
 "name": "Sandbender",
-"price": 6.99,
+"price": 12.99,
 "first_seen": "2026-11-11",
 "last_checked": "2026-12-01",
 "misses": 0
@@ -288,7 +288,7 @@
 },
 "6461348120": {
 "name": "R8 Companion",
-"price": 7.99,
+"price": 9.99,
 "first_seen": "2026-11-16",
 "last_checked": "2026-12-01",
 "misses": 0
@@ -519,7 +519,7 @@
 },
 "6759358968": {
 "name": "PadLab - Live Pads",
-"price": 1.69,
+"price": 2.99,
 "first_seen": "2026-11-22",
 "last_checked": "2026-12-01",
 "misses": 0
@@ -561,7 +561,7 @@
 },
 "791467318": {
 "name": "Vargo Anesthesia Mega App",
-"price": 79.99,
+"price": 99.99,
 "first_seen": "2026-11-23",
 "last_checked": "2026-12-01",
 "misses": 0
@@ -589,7 +589,7 @@
 },
 "1447768809": {
 "name": "Marvis Pro",
-"price": 4.99,
+"price": 9.99,
 "first_seen": "2026-11-24",
 "last_checked": "2026-12-01",
 "misses": 0
@@ -603,7 +603,7 @@
 },
 "1672085276": {
 "name": "Aiko",
-"price": 19.0,
+"price": 24.0,
 "first_seen": "2026-11-25",
 "last_checked": "2026-12-01",
 "misses": 0
@@ -687,7 +687,7 @@
 },
 "904237743": {
 "name": "Things 3",
-"price": 6.99,
+"price": 9.99,
 "first_seen": "2026-11-26",
 "last_checked": "2026-12-01",
 "misses": 0
@@ -1170,7 +1170,7 @@
 },
 "1033342465": {
 "name": "Just Press Record",
-"price": 3.99,
+"price": 6.99,
 "first_seen": "2026-11-27",
 "last_checked": "2026-12-01",
 "misses": 0
@@ -1191,7 +1191,7 @@
 },
 "1438243180": {
 "name": "Dark Reader for Safari",
-"price": 1.99,
+"price": 4.99,
 "first_seen": "2026-11-27",
 "last_checked": "2026-12-01",
 "misses": 0
@@ -1233,7 +1233,7 @@
 },
 "1612952507": {
 "name": "AeroPads - Pads & Soundscapes",
-"price": 0.99,
+"price": 6.99,
 "first_seen": "2026-11-28",
 "last_checked": "2026-12-01",
 "misses": 0
@@ -1487,6 +1487,48 @@
 "name": "EpicenterDSP Player",
 "price": 9.99,
 "first_seen": "2026-11-30",
+"last_checked": "2026-12-01",
+"misses": 0
+},
+"6823045499": {
+"name": "IvyPod",
+"price": 2.99,
+"first_seen": "2026-12-01",
+"last_checked": "2026-12-01",
+"misses": 0
+},
+"6806721202": {
+"name": "M8 Music Tracker",
+"price": 29.99,
+"first_seen": "2026-12-01",
+"last_checked": "2026-12-01",
+"misses": 0
+},
+"363978811": {
+"name": "Seconds Pro Interval Timer",
+"price": 7.99,
+"first_seen": "2026-12-01",
+"last_checked": "2026-12-01",
+"misses": 0
+},
+"6838387275": {
+"name": "Able2Control",
+"price": 9.99,
+"first_seen": "2026-12-01",
+"last_checked": "2026-12-01",
+"misses": 0
+},
+"430234732": {
+"name": "Site Audit Pro",
+"price": 12.9,
+"first_seen": "2026-12-01",
+"last_checked": "2026-12-01",
+"misses": 0
+},
+"6752807769": {
+"name": "DJ Rehab Mashups & Remixes",
+"price": 4.99,
+"first_seen": "2026-12-01",
 "last_checked": "2026-12-01",
 "misses": 0
 }
