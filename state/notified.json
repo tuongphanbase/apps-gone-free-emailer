@@ -821,7 +821,7 @@
 },
 "1462584573": {
 "name": "Schumann Resonance",
-"notified_on": "2026-10-18"
+"notified_on": "2026-12-03"
 },
 "392538848": {
 "name": "ToonCamera",
@@ -1173,7 +1173,7 @@
 },
 "1419939043": {
 "name": "The Rest Of Life",
-"notified_on": "2026-10-23"
+"notified_on": "2026-12-03"
 },
 "1457909769": {
 "name": "Grammar Fix",
@@ -1894,5 +1894,21 @@
 "1077483949": {
 "name": "Stellar Horizon",
 "notified_on": "2026-12-02"
+},
+"6794365531": {
+"name": "Psimulate – DC Game Emulator",
+"notified_on": "2026-12-03"
+},
+"1210614853": {
+"name": "Multi Stopwatch: Team Timer",
+"notified_on": "2026-12-03"
+},
+"1534770528": {
+"name": "Candle Calculator",
+"notified_on": "2026-12-03"
+},
+"1198057728": {
+"name": "Smart Closet – Your Stylist",
+"notified_on": "2026-12-03"
 }
 }
