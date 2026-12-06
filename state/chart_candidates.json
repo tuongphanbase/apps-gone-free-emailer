@@ -1134,7 +1134,7 @@
 "misses": 0
 },
 "482303584": {
-"name": "PDG PROmote 2026+",
+"name": "PDG PROmote 2027+",
 "price": 34.99,
 "first_seen": "2026-11-28",
 "last_checked": "2026-12-06",
@@ -1591,6 +1591,34 @@
 "6842783991": {
 "name": "TimeBand: Watch Day Timeline",
 "price": 0.99,
+"first_seen": "2026-12-06",
+"last_checked": "2026-12-06",
+"misses": 0
+},
+"6814210373": {
+"name": "Auday - All-Day Watch Recorder",
+"price": 9.99,
+"first_seen": "2026-12-06",
+"last_checked": "2026-12-06",
+"misses": 0
+},
+"406136981": {
+"name": "LaCuerda [PRO]",
+"price": 2.99,
+"first_seen": "2026-12-06",
+"last_checked": "2026-12-06",
+"misses": 0
+},
+"6766166468": {
+"name": "Real Sensi FF - PRO",
+"price": 0.99,
+"first_seen": "2026-12-06",
+"last_checked": "2026-12-06",
+"misses": 0
+},
+"6840914221": {
+"name": "Every Last Grain!",
+"price": 2.99,
 "first_seen": "2026-12-06",
 "last_checked": "2026-12-06",
 "misses": 0
