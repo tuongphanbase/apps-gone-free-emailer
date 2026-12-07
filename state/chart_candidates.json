@@ -147,7 +147,7 @@
 "misses": 0
 },
 "6759160117": {
-"name": "What Plane?",
+"name": "What Plane? Overhead Widget",
 "price": 6.99,
 "first_seen": "2026-11-18",
 "last_checked": "2026-12-07",
@@ -274,7 +274,7 @@
 },
 "6818644922": {
 "name": "TV Jr. – Live TV on HomeView",
-"price": 4.99,
+"price": 0.0,
 "first_seen": "2026-11-22",
 "last_checked": "2026-12-07",
 "misses": 0
@@ -1366,7 +1366,7 @@
 },
 "737479996": {
 "name": "Jingle+",
-"price": 0.99,
+"price": 0.0,
 "first_seen": "2026-12-04",
 "last_checked": "2026-12-07",
 "misses": 0
@@ -1569,7 +1569,7 @@
 },
 "6842783991": {
 "name": "TimeBand: Watch Day Timeline",
-"price": 0.99,
+"price": 2.99,
 "first_seen": "2026-12-06",
 "last_checked": "2026-12-07",
 "misses": 0
@@ -1599,6 +1599,20 @@
 "name": "Every Last Grain!",
 "price": 2.99,
 "first_seen": "2026-12-06",
+"last_checked": "2026-12-07",
+"misses": 0
+},
+"6822738484": {
+"name": "Face Witness",
+"price": 1.99,
+"first_seen": "2026-12-07",
+"last_checked": "2026-12-07",
+"misses": 0
+},
+"1543684531": {
+"name": "QZ Fitness",
+"price": 6.99,
+"first_seen": "2026-12-07",
 "last_checked": "2026-12-07",
 "misses": 0
 }
