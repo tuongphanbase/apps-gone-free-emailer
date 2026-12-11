@@ -50,7 +50,7 @@
 },
 "6816657062": {
 "name": "Go Narrow: Study Antibiotics",
-"price": 5.99,
+"price": 0.0,
 "first_seen": "2026-11-20",
 "last_checked": "2026-12-11",
 "misses": 0
@@ -92,7 +92,7 @@
 },
 "6835619709": {
 "name": "On Pace: Steps vs Average",
-"price": 2.99,
+"price": 0.99,
 "first_seen": "2026-11-20",
 "last_checked": "2026-12-11",
 "misses": 0
@@ -617,7 +617,7 @@
 },
 "1062022008": {
 "name": "LumaFusion",
-"price": 29.99,
+"price": 19.99,
 "first_seen": "2026-11-26",
 "last_checked": "2026-12-11",
 "misses": 0
@@ -1309,7 +1309,7 @@
 "misses": 0
 },
 "6841396712": {
-"name": "ipodME | Offline Music Player",
+"name": "ipodME: Retro Music Player",
 "price": 3.99,
 "first_seen": "2026-12-05",
 "last_checked": "2026-12-11",
