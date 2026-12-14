@@ -1148,7 +1148,7 @@
 "misses": 0
 },
 "6822194774": {
-"name": "TypeDraw",
+"name": "TypeDraw: Your Notebook",
 "price": 4.99,
 "first_seen": "2026-12-04",
 "last_checked": "2026-12-14",
@@ -1514,6 +1514,20 @@
 "407838198": {
 "name": "Stack the Countries®",
 "price": 2.99,
+"first_seen": "2026-12-14",
+"last_checked": "2026-12-14",
+"misses": 0
+},
+"534302903": {
+"name": "Wise Words for Moms",
+"price": 1.99,
+"first_seen": "2026-12-14",
+"last_checked": "2026-12-14",
+"misses": 0
+},
+"6448477521": {
+"name": "PewPewPew - Fingergun",
+"price": 0.99,
 "first_seen": "2026-12-14",
 "last_checked": "2026-12-14",
 "misses": 0
