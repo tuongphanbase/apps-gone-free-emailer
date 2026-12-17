@@ -1274,7 +1274,7 @@
 "misses": 0
 },
 "6836665970": {
-"name": "Flickey",
+"name": "Flickey: One-Handed Keyboard",
 "price": 0.99,
 "first_seen": "2026-12-09",
 "last_checked": "2026-12-17",
@@ -1514,6 +1514,34 @@
 "1672085276": {
 "name": "Aiko",
 "price": 24.0,
+"first_seen": "2026-12-17",
+"last_checked": "2026-12-17",
+"misses": 0
+},
+"1589391989": {
+"name": "Mapper for Safari",
+"price": 1.99,
+"first_seen": "2026-12-17",
+"last_checked": "2026-12-17",
+"misses": 0
+},
+"1443988620": {
+"name": "Quantumult X",
+"price": 9.99,
+"first_seen": "2026-12-17",
+"last_checked": "2026-12-17",
+"misses": 0
+},
+"6840866819": {
+"name": "Beer Tap: Fill Up",
+"price": 0.99,
+"first_seen": "2026-12-17",
+"last_checked": "2026-12-17",
+"misses": 0
+},
+"6815791955": {
+"name": "Private LLM - Offline AI Chat",
+"price": 4.99,
 "first_seen": "2026-12-17",
 "last_checked": "2026-12-17",
 "misses": 0
