@@ -857,7 +857,7 @@
 },
 "586387813": {
 "name": "Santa Voicemail",
-"notified_on": "2026-10-22"
+"notified_on": "2026-12-17"
 },
 "648616205": {
 "name": "Chronicle – Journal Diary",
@@ -1165,7 +1165,7 @@
 },
 "583253512": {
 "name": "Minimal Islamic Prayer Times",
-"notified_on": "2026-11-04"
+"notified_on": "2026-12-17"
 },
 "662692296": {
 "name": "Sight Reading Machine",
@@ -1846,5 +1846,17 @@
 "620009806": {
 "name": "Skyrim Database: Map & Alchemy",
 "notified_on": "2026-12-16"
+},
+"1178474133": {
+"name": "sufi: dhikr & tasbeeh counter",
+"notified_on": "2026-12-17"
+},
+"6502619005": {
+"name": "2nd in Command: The Old World",
+"notified_on": "2026-12-17"
+},
+"1541725092": {
+"name": "2nd In Command: Bolt Action",
+"notified_on": "2026-12-17"
 }
 }
