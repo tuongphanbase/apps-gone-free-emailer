@@ -1,0 +1,79 @@
+{
+ "captured_at": "2026-12-21T09:54:05Z",
+ "checks": {
+  "App Store top-paid chart and lookup": {
+   "error": null,
+   "requests": [
+    "GET https://rss.applemarketingtools.com/api/v2/us/apps/top-paid/100/apps.json",
+    "GET https://itunes.apple.com/lookup?id=932747118%2C294934058%2C6793744610%2C916366645%2C6805318319&country=us&entity=software"
+   ],
+   "seconds": 1.2,
+   "status": "answered"
+  },
+  "AppDovo pages": {
+   "error": null,
+   "requests": [
+    "GET https://appdovo.com/apps-gone-free-today/",
+    "GET https://appdovo.com/deals/"
+   ],
+   "seconds": 1.4,
+   "status": "answered"
+  },
+  "iGeeksBlog page": {
+   "error": null,
+   "requests": [
+    "GET https://www.igeeksblog.com/paid-iphone-apps-gone-free/"
+   ],
+   "seconds": 0.5,
+   "status": "answered"
+  }
+ },
+ "responses": {
+  "GET https://appdovo.com/apps-gone-free-today/": {
+   "encoding": "ISO-8859-1",
+   "file": "002-appdovo-com-apps-gone-free-today.html.gz",
+   "headers": {
+    "content-type": "text/html",
+    "last-modified": "Mon, 21 Dec 2026 09:37:51 GMT"
+   },
+   "status": 200,
+   "url": "https://appdovo.com/apps-gone-free-today/"
+  },
+  "GET https://appdovo.com/deals/": {
+   "encoding": "UTF-8",
+   "file": "003-appdovo-com-deals.html.gz",
+   "headers": {
+    "content-type": "text/html; charset=UTF-8"
+   },
+   "status": 200,
+   "url": "https://appdovo.com/deals/"
+  },
+  "GET https://itunes.apple.com/lookup?id=932747118%2C294934058%2C6793744610%2C916366645%2C6805318319&country=us&entity=software": {
+   "encoding": "utf-8",
+   "file": "005-itunes-apple-com-lookup.txt.gz",
+   "headers": {
+    "content-type": "text/javascript; charset=utf-8"
+   },
+   "status": 200,
+   "url": "https://itunes.apple.com/lookup?id=932747118%2C294934058%2C6793744610%2C916366645%2C6805318319&country=us&entity=software"
+  },
+  "GET https://rss.applemarketingtools.com/api/v2/us/apps/top-paid/100/apps.json": {
+   "encoding": "utf-8",
+   "file": "004-rss-marketingtools-apple-com-api-v2-us-apps-top-paid-100-app.json.gz",
+   "headers": {
+    "content-type": "application/json; charset=utf-8"
+   },
+   "status": 200,
+   "url": "https://rss.marketingtools.apple.com/api/v2/us/apps/top-paid/100/apps.json"
+  },
+  "GET https://www.igeeksblog.com/paid-iphone-apps-gone-free/": {
+   "encoding": "utf-8",
+   "file": "001-www-igeeksblog-com-paid-iphone-apps-gone-free.html.gz",
+   "headers": {
+    "content-type": "text/html; charset=utf-8"
+   },
+   "status": 200,
+   "url": "https://www.igeeksblog.com/paid-iphone-apps-gone-free/"
+  }
+ }
+}
