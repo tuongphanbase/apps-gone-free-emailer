@@ -474,6 +474,20 @@ SOURCES = [
 DEBUG_DIR = "debug"
 
 
+# Names of the scraped sources that failed or parsed 0 apps in the last fetch_all_sources().
+SOURCE_FAILURES = []
+
+
+def report_status(level, message):
+    """
+    Leave a note for the emailer dashboard: a GitHub Actions annotation
+    titled "bot-status". Use "error" when every source came back empty and
+    no email was sent, "warning" when some sources failed.
+    """
+    text = " ".join(str(message).split()).replace("%", "%25")
+    print(f"::{level} title=bot-status::{text}", flush=True)
+
+
 def fetch_all_sources():
     """Fetches + parses every entry in SOURCES, tolerating any one of them
     failing (same graceful-degradation spirit as currency-rate-emailer's
@@ -491,12 +505,14 @@ def fetch_all_sources():
     'debug-html' workflow artifact either way, see README)."""
     seen_ids = set()
     all_apps = []
+    del SOURCE_FAILURES[:]
     for source in SOURCES:
         try:
             resp = http_get(source["url"], attempts=2)
             apps = source["parser"](resp.text)
             print(f"  {source['name']}: parsed {len(apps)} app(s) from {source['url']}")
             if not apps:
+                SOURCE_FAILURES.append(source["name"])
                 looks_relevant = "gone free" in resp.text.lower() or "apps.apple.com" in resp.text.lower()
                 if looks_relevant:
                     explanation = ("the content looks like the real page, so the parser most "
@@ -521,6 +537,7 @@ def fetch_all_sources():
                     all_apps.append(app)
         except requests.RequestException as e:
             print(f"  {source['name']} fetch failed: {e}", file=sys.stderr)
+            SOURCE_FAILURES.append(source["name"])
     return all_apps
 
 
@@ -1152,9 +1169,12 @@ def cmd_generate():
         print("Every source found 0 apps this run - probably a scraper/markup or API problem, "
               "not a quiet day. Aborting without sending or touching the notified-apps state.",
               file=sys.stderr)
+        report_status("error", "Mọi nguồn đều trả về 0 app (lỗi trang hoặc lỗi đọc trang), không gửi email.")
         with open(os.path.join(EMAIL_DIR, "meta.json"), "w") as f:
             json.dump({"send": False, "scraped": 0, "chart": 0, "new": 0, "repeat": 0}, f)
         return
+    if SOURCE_FAILURES:
+        report_status("warning", f"Nguồn lỗi hoặc 0 app: {', '.join(SOURCE_FAILURES)}.")
 
     new_apps, repeat_apps = split_new_and_repeat(combined, old_state)
     stats = {"scraped": len(verified), "chart": len(chart_new), "new": len(new_apps), "repeat": len(repeat_apps)}
