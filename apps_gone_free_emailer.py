@@ -201,7 +201,7 @@ APPS_RECIPIENT = os.environ.get("APPS_RECIPIENT")
 
 # --- HTTP helper ---------------------------------------------------------
 
-def http_get(url, params=None, timeout=20):
+def _http_get_once(url, params, timeout):
     """GET a URL, verifying TLS against certifi's CA bundle explicitly (same
     reasoning as the other emailers' fetch_page()). Raises on non-2xx."""
     try:
@@ -218,6 +218,28 @@ def http_get(url, params=None, timeout=20):
         resp = requests.get(url, headers=HEADERS, params=params, timeout=timeout, verify=False)
         resp.raise_for_status()
         return resp
+
+
+HTTP_RETRY_DELAY_SECONDS = 5
+
+
+def http_get(url, params=None, timeout=20, attempts=1):
+    """GET a URL (see _http_get_once). With attempts > 1, a timeout, dropped
+    connection or 429/5xx answer is retried after a short wait, so one slow
+    response doesn't cost a whole source for this run."""
+    for attempt in range(1, attempts + 1):
+        try:
+            return _http_get_once(url, params, timeout)
+        except (requests.exceptions.Timeout, requests.exceptions.ConnectionError,
+                requests.exceptions.HTTPError) as e:
+            if isinstance(e, requests.exceptions.SSLError):
+                raise
+            status = getattr(getattr(e, "response", None), "status_code", None)
+            transient = status is None or status == 429 or status >= 500
+            if not transient or attempt == attempts:
+                raise
+            print(f"  {url} - {e} - retrying in {HTTP_RETRY_DELAY_SECONDS}s...", file=sys.stderr)
+            time.sleep(HTTP_RETRY_DELAY_SECONDS)
 
 
 # --- Source: iGeeksBlog ---------------------------------------------------
@@ -471,7 +493,7 @@ def fetch_all_sources():
     all_apps = []
     for source in SOURCES:
         try:
-            resp = http_get(source["url"])
+            resp = http_get(source["url"], attempts=2)
             apps = source["parser"](resp.text)
             print(f"  {source['name']}: parsed {len(apps)} app(s) from {source['url']}")
             if not apps:
@@ -521,7 +543,7 @@ def lookup_apps(app_ids, country=COUNTRY):
     for i, batch in enumerate(batches):
         params = {"id": ",".join(batch), "country": country, "entity": "software"}
         try:
-            resp = http_get(LOOKUP_URL, params=params)
+            resp = http_get(LOOKUP_URL, params=params, attempts=2)
             data = resp.json()
             for item in data.get("results", []):
                 app_id = str(item.get("trackId", ""))
