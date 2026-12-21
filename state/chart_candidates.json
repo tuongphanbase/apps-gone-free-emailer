@@ -561,7 +561,7 @@
 },
 "6831618502": {
 "name": "Pretend Piano: Air Instruments",
-"price": 0.99,
+"price": 0.69,
 "first_seen": "2026-12-12",
 "last_checked": "2026-12-21",
 "misses": 0
@@ -1430,6 +1430,48 @@
 "1564403188": {
 "name": "StbEmuTV (Pro)",
 "price": 8.99,
+"first_seen": "2026-12-21",
+"last_checked": "2026-12-21",
+"misses": 0
+},
+"6819150080": {
+"name": "Duo Aquarium",
+"price": 1.99,
+"first_seen": "2026-12-21",
+"last_checked": "2026-12-21",
+"misses": 0
+},
+"6777792345": {
+"name": "Blueprint 4-Track",
+"price": 6.99,
+"first_seen": "2026-12-21",
+"last_checked": "2026-12-21",
+"misses": 0
+},
+"6766740987": {
+"name": "TV Remote Control & Media Cast",
+"price": 3.99,
+"first_seen": "2026-12-21",
+"last_checked": "2026-12-21",
+"misses": 0
+},
+"1257281849": {
+"name": "SkySafari",
+"price": 0.99,
+"first_seen": "2026-12-21",
+"last_checked": "2026-12-21",
+"misses": 0
+},
+"6444631986": {
+"name": "AstroShader",
+"price": 1.99,
+"first_seen": "2026-12-21",
+"last_checked": "2026-12-21",
+"misses": 0
+},
+"1489470545": {
+"name": "iFacialMocap",
+"price": 7.99,
 "first_seen": "2026-12-21",
 "last_checked": "2026-12-21",
 "misses": 0
