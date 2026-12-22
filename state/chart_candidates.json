@@ -343,7 +343,7 @@
 "misses": 0
 },
 "6842783991": {
-"name": "TimeBand: Calendar Watch Face",
+"name": "TimeBand: Watch Day Timeline",
 "price": 0.0,
 "first_seen": "2026-12-06",
 "last_checked": "2026-12-22",
@@ -1472,6 +1472,13 @@
 "951627022": {
 "name": "Photo Scan Plus",
 "price": 1.99,
+"first_seen": "2026-12-22",
+"last_checked": "2026-12-22",
+"misses": 0
+},
+"6833612161": {
+"name": "MeetFreak",
+"price": 4.99,
 "first_seen": "2026-12-22",
 "last_checked": "2026-12-22",
 "misses": 0
