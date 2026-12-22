@@ -275,53 +275,17 @@
 "name": "gotBottle: Wine Notes",
 "notified_on": "2026-12-08"
 },
-"514233379": {
-"name": "Little Memory: One Line a Day",
-"notified_on": "2026-10-19"
-},
 "1469501855": {
 "name": "Rise – Archery Scoring Tracker",
 "notified_on": "2026-11-19"
-},
-"1023494850": {
-"name": "Threedi",
-"notified_on": "2026-10-19"
-},
-"1042987645": {
-"name": "Face Swap Live",
-"notified_on": "2026-10-19"
-},
-"1499570640": {
-"name": "Anti Pong",
-"notified_on": "2026-10-19"
-},
-"585665931": {
-"name": "Sidius Nova",
-"notified_on": "2026-10-19"
-},
-"1502159977": {
-"name": "Subscriptions Manager",
-"notified_on": "2026-10-19"
 },
 "6450286708": {
 "name": "Simply.Bible",
 "notified_on": "2026-12-02"
 },
-"1386420171": {
-"name": "blitzerfunk: Speed Cameras",
-"notified_on": "2026-10-19"
-},
 "1195301998": {
 "name": "Numerology",
 "notified_on": "2026-11-28"
-},
-"474003191": {
-"name": "Recipes for Filters & Presets",
-"notified_on": "2026-10-19"
-},
-"6759283849": {
-"name": "Garden Planner: Niwa",
-"notified_on": "2026-10-19"
 },
 "6444367413": {
 "name": "Solid Focus Timer",
@@ -1614,5 +1578,9 @@
 "6494989453": {
 "name": "Image Resizer.",
 "notified_on": "2026-12-21"
+},
+"6443910980": {
+"name": "Textify – find in text",
+"notified_on": "2026-12-22"
 }
 }
