@@ -333,7 +333,7 @@
 },
 "6742316732": {
 "name": "ImgRef",
-"notified_on": "2026-10-21"
+"notified_on": "2026-12-23"
 },
 "1067049945": {
 "name": "Paddles! Pong edition",
@@ -361,7 +361,7 @@
 },
 "1135177439": {
 "name": "المؤذن وادوات المسلم",
-"notified_on": "2026-10-21"
+"notified_on": "2026-12-23"
 },
 "788355019": {
 "name": "OpEvol",
@@ -917,7 +917,7 @@
 },
 "1102035266": {
 "name": "PVE Remote for Proxmox",
-"notified_on": "2026-11-12"
+"notified_on": "2026-12-23"
 },
 "1477589079": {
 "name": "DoF: Depth of Field Calculator",
@@ -1589,6 +1589,10 @@
 },
 "491185234": {
 "name": "Nisargadatta Maharaj Quotes",
+"notified_on": "2026-12-23"
+},
+"1159538483": {
+"name": "30 Second Life: Redux",
 "notified_on": "2026-12-23"
 }
 }
