@@ -71,7 +71,7 @@
 },
 "6816896250": {
 "name": "Tiny Computers",
-"price": 3.99,
+"price": 4.99,
 "first_seen": "2026-12-06",
 "last_checked": "2026-12-27",
 "misses": 0
@@ -1473,6 +1473,27 @@
 "name": "Plezy: Media Server Client",
 "price": 5.99,
 "first_seen": "2026-12-26",
+"last_checked": "2026-12-27",
+"misses": 0
+},
+"6749840287": {
+"name": "Conduit: Open WebUI & AI",
+"price": 3.99,
+"first_seen": "2026-12-27",
+"last_checked": "2026-12-27",
+"misses": 0
+},
+"6842525823": {
+"name": "Retro Album: Photo Book",
+"price": 2.99,
+"first_seen": "2026-12-27",
+"last_checked": "2026-12-27",
+"misses": 0
+},
+"6836708665": {
+"name": "Koko - AI Art & Friends",
+"price": 0.99,
+"first_seen": "2026-12-27",
 "last_checked": "2026-12-27",
 "misses": 0
 }
