@@ -568,7 +568,7 @@
 },
 "298206806": {
 "name": "iReal Pro",
-"price": 21.99,
+"price": 22.99,
 "first_seen": "2026-12-18",
 "last_checked": "2026-12-28",
 "misses": 0
@@ -1444,6 +1444,13 @@
 "6819076554": {
 "name": "CairnOS",
 "price": 9.99,
+"first_seen": "2026-12-28",
+"last_checked": "2026-12-28",
+"misses": 0
+},
+"448474423": {
+"name": "Couch to 5K® - Run training",
+"price": 4.99,
 "first_seen": "2026-12-28",
 "last_checked": "2026-12-28",
 "misses": 0
