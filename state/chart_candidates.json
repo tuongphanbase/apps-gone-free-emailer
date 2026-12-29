@@ -162,7 +162,7 @@
 },
 "6831618502": {
 "name": "Pretend Piano: Air Instruments",
-"price": 0.0,
+"price": 0.69,
 "first_seen": "2026-12-12",
 "last_checked": "2026-12-29",
 "misses": 0
@@ -1451,6 +1451,27 @@
 "1543684531": {
 "name": "QZ Fitness",
 "price": 6.99,
+"first_seen": "2026-12-29",
+"last_checked": "2026-12-29",
+"misses": 0
+},
+"1498550832": {
+"name": "ASCCP Management Guidelines",
+"price": 14.99,
+"first_seen": "2026-12-29",
+"last_checked": "2026-12-29",
+"misses": 0
+},
+"453571750": {
+"name": "Knots 3D",
+"price": 5.99,
+"first_seen": "2026-12-29",
+"last_checked": "2026-12-29",
+"misses": 0
+},
+"1319082167": {
+"name": "Number Shield",
+"price": 2.99,
 "first_seen": "2026-12-29",
 "last_checked": "2026-12-29",
 "misses": 0
