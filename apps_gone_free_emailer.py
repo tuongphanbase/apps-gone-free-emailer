@@ -1165,6 +1165,10 @@ def cmd_generate():
         subject = f"iOS Apps Gone Free - nothing new today - {now.strftime('%d/%m/%Y %H:%M')}"
 
     rehost_icons(new_apps)  # no-op outside GitHub Actions - see function docstring
+    # Since 30/12/2026 the workflow sends no email of its own: the new apps go
+    # to docs/digest.json, and emailer-dashboard's morning summary lists the
+    # ones of the last day.
+    botkit.add_digest_items(digest_items(new_apps), link=("Xem trang app miễn phí", IGEEKSBLOG_URL))
     html_body = build_html(new_apps, timestamp, stats)
     text_body = build_plain_text(new_apps, timestamp, stats)
 
@@ -1178,6 +1182,19 @@ def cmd_generate():
         json.dump({"send": True, **stats}, f)
 
     print(f"Generated email ({len(new_apps)} new app(s)). Saved to ./{EMAIL_DIR}/")
+
+
+def digest_items(apps):
+    """New apps as items of the morning summary (botkit.add_digest_items)."""
+    items = []
+    for app in apps:
+        badge, _ = price_badge(app["price_label"])
+        bits = [badge, app.get("genre", "")]
+        if app.get("rating"):
+            bits.append(f"{app['rating']:.1f}★ ({app.get('rating_count', 0):,})")
+        items.append({"id": str(app["id"]), "title": app["name"], "url": app["url"],
+                      "image": app.get("icon") or None, "meta": " · ".join(b for b in bits if b)})
+    return items
 
 
 def cmd_send():

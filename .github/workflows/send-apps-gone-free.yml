@@ -12,10 +12,6 @@ jobs:
   send-email:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    env:
-      # Without the Gmail secrets, the Send step is skipped (with a warning)
-      # instead of failing the run every time.
-      HAS_GMAIL: ${{ secrets.GMAIL_ADDRESS != '' && secrets.GMAIL_APP_PASSWORD != '' }}
     steps:
       - name: Checkout main
         uses: actions/checkout@v7
@@ -114,22 +110,23 @@ jobs:
             echo "No new icons published - skipping wait."
           fi
 
-      - name: Warn that the Gmail secrets are missing
-        if: env.HAS_GMAIL != 'true'
-        run: echo "::warning::GMAIL_ADDRESS / GMAIL_APP_PASSWORD secrets are not set, so no email was sent. Add them in Settings -> Secrets and variables -> Actions."
-
-      - name: Send email
-        if: env.HAS_GMAIL == 'true'
-        env:
-          PYTHONUNBUFFERED: "1"
-          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
-          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-          APPS_RECIPIENT: ${{ secrets.APPS_RECIPIENT }}
-        run: python apps_gone_free_emailer.py send
+      - name: Save the new apps for the morning summary
+        # Since 30/12/2026 no email of its own: generate adds the new apps to
+        # docs/digest.json, and emailer-dashboard's morning summary email
+        # (from 7:00) lists those of the last day. Committed only when it changed.
+        run: |
+          [ -f docs/digest.json ] || exit 0
+          git add docs/digest.json
+          if git diff --cached --quiet; then
+            echo "No new apps this run."
+            exit 0
+          fi
+          git commit -q -m "Update apps for the morning summary [skip ci]"
+          git pull -q --rebase origin "$GITHUB_REF_NAME"
+          git push -q origin "HEAD:$GITHUB_REF_NAME"
 
       - name: Persist dedup state to state branch
-        # Only remember items as sent if the email actually went out.
-        if: env.HAS_GMAIL == 'true'
+        # Remember the apps once they are in docs/digest.json.
         run: |
           cd state-wt
           git add -A

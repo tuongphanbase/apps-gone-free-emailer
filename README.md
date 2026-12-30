@@ -1,5 +1,13 @@
 # iOS Apps Gone Free Emailer (runs on GitHub Actions, no local computer needed)
 
+> Since 30/12/2026 the bot sends no email of its own. Each run (every 30
+> minutes) adds the apps that newly went free to `docs/digest.json`, and the
+> "Tổng hợp buổi sáng" email of
+> [emailer-dashboard](https://github.com/tuongphanbase/emailer-dashboard)
+> (from 7:00) lists those of the last day in its "App iOS đang miễn phí"
+> section. `generate` then `send` still sends a separate email by hand. The
+> text below is from before.
+
 Emails you a digest of iOS apps that have gone free today, automatically,
 via GitHub's free scheduled-workflow runners.
 

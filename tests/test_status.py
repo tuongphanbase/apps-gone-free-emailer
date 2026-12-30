@@ -62,5 +62,35 @@ class StatusNotes(unittest.TestCase):
         self.assertNotIn("::error", out)
 
 
+class Digest(unittest.TestCase):
+    APP = {"id": "42", "name": "Calc Pro", "url": "https://apps.apple.com/app/id42", "icon": "https://x/i.png",
+           "price_label": "Free", "genre": "Utilities", "rating": 4.5, "rating_count": 1200, "source": "iGeeksBlog"}
+
+    def test_items(self):
+        self.assertEqual(emailer.digest_items([self.APP]), [{
+            "id": "42", "title": "Calc Pro", "url": "https://apps.apple.com/app/id42", "image": "https://x/i.png",
+            "meta": "FREE · Utilities · 4.5★ (1,200)"}])
+
+    def test_new_apps_go_to_the_morning_summary(self):
+        cwd = os.getcwd()
+        with tempfile.TemporaryDirectory() as tmp:
+            os.chdir(tmp)
+            try:
+                src = [{"name": "Up", "url": "https://up.example/", "parser": lambda t: [dict(self.APP)]}]
+                with mock.patch.object(emailer, "SOURCES", src), \
+                        mock.patch.object(emailer, "http_get", return_value=mock.Mock(text="<html></html>", status_code=200)), \
+                        mock.patch.object(emailer, "enrich_and_verify", side_effect=lambda apps: apps), \
+                        mock.patch.object(emailer, "discover_chart_gone_free", return_value=([], {"seen": {}})), \
+                        mock.patch.object(emailer, "split_new_and_repeat", side_effect=lambda apps, st: (apps, [])), \
+                        mock.patch.object(emailer, "ICON_ASSETS_DIR", ""), \
+                        contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                    emailer.cmd_generate()
+                saved = emailer.botkit.load_json(emailer.botkit.DIGEST_FILE)
+            finally:
+                os.chdir(cwd)
+        self.assertEqual([i["title"] for i in saved["items"]], ["Calc Pro"])
+        self.assertIn("seen_at", saved["items"][0])
+
+
 if __name__ == "__main__":
     unittest.main()
