@@ -1387,7 +1387,7 @@
 },
 "6816896250": {
 "name": "Tiny Computers",
-"price": 4.99,
+"price": 3.99,
 "first_seen": "2026-12-28",
 "last_checked": "2026-12-30",
 "misses": 0
@@ -1458,6 +1458,20 @@
 "1134770838": {
 "name": "Ugly's Electrical References",
 "price": 12.99,
+"first_seen": "2026-12-30",
+"last_checked": "2026-12-30",
+"misses": 0
+},
+"6838600152": {
+"name": "Super 808 Drums - Drum Machine",
+"price": 4.99,
+"first_seen": "2026-12-30",
+"last_checked": "2026-12-30",
+"misses": 0
+},
+"378503081": {
+"name": "Groundwire: VoIP SIP Softphone",
+"price": 9.99,
 "first_seen": "2026-12-30",
 "last_checked": "2026-12-30",
 "misses": 0
