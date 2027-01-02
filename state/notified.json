@@ -407,33 +407,9 @@
 "name": "Pocket Jam: Loop & Tempo",
 "notified_on": "2026-12-16"
 },
-"765092611": {
-"name": "New Year’s Eve Counter",
-"notified_on": "2026-10-30"
-},
-"450058734": {
-"name": "LDS Scripture Power Memorization",
-"notified_on": "2026-10-30"
-},
-"585965009": {
-"name": "Bedside Alarm Clock: Nightside",
-"notified_on": "2026-10-30"
-},
-"757055069": {
-"name": "Solutionist",
-"notified_on": "2026-10-30"
-},
 "1390334198": {
 "name": "Tuning Fork Pro",
 "notified_on": "2026-12-09"
-},
-"1135300319": {
-"name": "Remote KeyPad and NumPad Pro",
-"notified_on": "2026-10-30"
-},
-"1385628859": {
-"name": "Highlighter for Safari",
-"notified_on": "2026-10-30"
 },
 "536166856": {
 "name": "HearingAmp",
@@ -1570,5 +1546,9 @@
 "363949050": {
 "name": "Backgammon HD",
 "notified_on": "2027-01-01"
+},
+"659125750": {
+"name": "Night Web Browser by Alex",
+"notified_on": "2027-01-02"
 }
 }
